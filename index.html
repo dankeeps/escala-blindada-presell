@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocolo Escala Blindada · Aula ao vivo 22/12 às 20h</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Inter:wght@500;800;900&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#fff;color:#111}
+  body{font-family:Inter,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center}
+  .wrap{width:100%;max-width:980px;padding:28px 20px 40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+
+  .tag{font-family:Kalam,cursive;font-weight:700;font-size:20px;letter-spacing:.04em;color:#d62828;position:relative;display:inline-block;margin-bottom:10px}
+  .tag svg{position:absolute;left:-4%;bottom:-8px;width:108%;height:12px}
+
+  h1{font-weight:900;font-size:clamp(26px,4.4vw,46px);line-height:1.12;letter-spacing:-.02em;max-width:900px;text-transform:uppercase}
+  h1 .hl{background:linear-gradient(180deg,transparent 52%,#ffe14d 52%,#ffe14d 92%,transparent 92%);padding:0 .12em}
+
+  .sub{font-size:clamp(15px,1.8vw,18px);color:#444;margin-top:14px;max-width:640px;line-height:1.45;font-weight:500}
+
+  .video{position:relative;width:100%;margin-top:26px;aspect-ratio:16/9;background:#fff;border:3px solid #111;border-radius:10px;box-shadow:8px 8px 0 #111;overflow:hidden}
+  .video svg.map{position:absolute;inset:0;width:100%;height:100%}
+  .bar{position:absolute;left:0;right:0;bottom:0;height:5px;background:#eee}
+  .bar i{display:block;height:100%;width:0;background:#d62828}
+
+  .note{font-family:Kalam,cursive;font-size:20px;color:#1d4ed8;margin-top:18px;transform:rotate(-1.5deg)}
+
+  .cta{margin-top:18px;display:inline-block;background:#d62828;color:#fff;text-decoration:none;font-weight:900;font-size:clamp(18px,2.2vw,22px);letter-spacing:.02em;padding:18px 38px;border:3px solid #111;border-radius:10px;box-shadow:5px 5px 0 #111;transition:transform .12s,box-shadow .12s}
+  .cta:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 #111}
+  .small{margin-top:12px;font-size:14px;color:#666;font-weight:500}
+
+  /* animação do mapa */
+  .s path,.s rect.box,.s ellipse{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .9s ease-in-out}
+  .s text{opacity:0;transition:opacity .5s ease}
+  .s .mark{transform:scaleX(0);transform-box:fill-box;transform-origin:left;transition:transform .45s ease-out}
+  .s.on path,.s.on rect.box,.s.on ellipse{stroke-dashoffset:0}
+  .s.on text{opacity:1}
+  .s.on .mark{transform:scaleX(1)}
+  .map{transition:opacity .6s}
+  .map.fade{opacity:0}
+  @media (prefers-reduced-motion:reduce){
+    .s path,.s rect.box,.s ellipse{stroke-dashoffset:0;transition:none}
+    .s text{opacity:1;transition:none}.s .mark{transform:none;transition:none}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <span class="tag">PROTOCOLO ESCALA BLINDADA
+    <svg viewBox="0 0 200 12" preserveAspectRatio="none"><path d="M2 8 C 50 2, 120 12, 198 4" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/></svg>
+  </span>
+
+  <h1>Como aprovar criativos no Meta e montar uma estrutura que escala <span class="hl">até com suas contas caindo</span></h1>
+
+  <div class="video" aria-label="Mapa mental do Protocolo Escala Blindada">
+    <svg class="map" id="map" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="4"/>
+          <feDisplacementMap in="SourceGraphic" scale="5"/>
+        </filter>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 0 L10 5 L0 10" fill="none" stroke="#111" stroke-width="1.6" style="stroke-dasharray:none"/>
+        </marker>
+      </defs>
+
+      <g font-family="Kalam, cursive" text-anchor="middle" fill="#111" stroke-linecap="round" stroke-linejoin="round">
+
+        <!-- centro -->
+        <g class="s" data-t="0">
+          <ellipse cx="800" cy="450" rx="215" ry="92" fill="none" stroke="#111" stroke-width="5" pathLength="1" filter="url(#rough)"/>
+          <ellipse cx="803" cy="446" rx="207" ry="88" fill="none" stroke="#111" stroke-width="2.5" pathLength="1" filter="url(#rough)" style="transition-delay:.3s"/>
+        </g>
+        <g class="s" data-t="700">
+          <rect class="mark" x="640" y="422" width="320" height="34" fill="#ffe14d" rx="6"/>
+          <text x="800" y="438" font-size="52" font-weight="700">ESCALA</text>
+          <text x="800" y="492" font-size="52" font-weight="700">BLINDADA</text>
+        </g>
+
+        <!-- pilar 1 -->
+        <g class="s" data-t="1500">
+          <path d="M630 400 C 560 330, 520 300, 470 262" fill="none" stroke="#111" stroke-width="4" pathLength="1" marker-end="url(#arrow)" filter="url(#rough)"/>
+        </g>
+        <g class="s" data-t="2200">
+          <rect class="box" x="150" y="120" width="420" height="125" rx="14" fill="none" stroke="#d62828" stroke-width="4.5" pathLength="1" filter="url(#rough)"/>
+          <text x="360" y="168" font-size="30" fill="#d62828" font-weight="700">PILAR 1</text>
+          <text x="360" y="218" font-size="46" font-weight="700">Estrutura Blindada</text>
+        </g>
+
+        <g class="s" data-t="3100">
+          <path d="M230 250 C 200 300, 170 330, 160 370" fill="none" stroke="#111" stroke-width="3.5" pathLength="1" marker-end="url(#arrow)" filter="url(#rough)"/>
+          <text x="170" y="425" font-size="44" font-weight="700" fill="#1d4ed8">Setup</text>
+          <text x="170" y="468" font-size="30">acesso, conta,</text>
+          <text x="170" y="504" font-size="30">BM, domínio…</text>
+        </g>
+        <g class="s" data-t="4000">
+          <path d="M330 250 C 340 380, 350 500, 380 568" fill="none" stroke="#111" stroke-width="3.5" pathLength="1" marker-end="url(#arrow)" filter="url(#rough)"/>
+          <text x="395" y="620" font-size="44" font-weight="700" fill="#1d4ed8">Criativo</text>
+          <text x="395" y="662" font-size="30">como aprovar</text>
+          <text x="395" y="698" font-size="30">muito mais ads</text>
+        </g>
+        <g class="s" data-t="4900">
+          <path d="M260 520 C 230 610, 190 680, 175 735" fill="none" stroke="#111" stroke-width="3.5" pathLength="1" marker-end="url(#arrow)" filter="url(#rough)"/>
+          <text x="175" y="790" font-size="44" font-weight="700" fill="#1d4ed8">Esteira</text>
+          <text x="175" y="832" font-size="30">contingência de escala</text>
+        </g>
+
+        <!-- pilar 2 -->
+        <g class="s" data-t="5900">
+          <path d="M975 405 C 1040 340, 1090 300, 1135 268" fill="none" stroke="#111" stroke-width="4" pathLength="1" marker-end="url(#arrow)" filter="url(#rough)"/>
+        </g>
+        <g class="s" data-t="6600">
+          <rect class="box" x="1030" y="120" width="420" height="125" rx="14" fill="none" stroke="#d62828" stroke-width="4.5" pathLength="1" filter="url(#rough)"/>
+          <text x="1240" y="168" font-size="30" fill="#d62828" font-weight="700">PILAR 2</text>
+          <text x="1240" y="218" font-size="46" font-weight="700">Escala Acelerada</text>
+        </g>
+        <g class="s" data-t="7500">
+          <path d="M1380 250 C 1410 310, 1420 350, 1415 395" fill="none" stroke="#111" stroke-width="3.5" pathLength="1" marker-end="url(#arrow)" filter="url(#rough)"/>
+          <text x="1400" y="450" font-size="44" font-weight="700" fill="#1d4ed8">Campanhas</text>
+          <text x="1400" y="492" font-size="30">a estrutura que</text>
+          <text x="1400" y="528" font-size="30">funciona agora</text>
+        </g>
+        <g class="s" data-t="8400">
+          <path d="M1180 250 C 1150 420, 1170 560, 1225 640" fill="none" stroke="#111" stroke-width="3.5" pathLength="1" marker-end="url(#arrow)" filter="url(#rough)"/>
+          <text x="1300" y="695" font-size="44" font-weight="700" fill="#1d4ed8">Escalar rápido</text>
+          <text x="1300" y="737" font-size="30">mesmo quando</text>
+          <text x="1300" y="773" font-size="30">uma conta cai</text>
+        </g>
+
+        <!-- recado embaixo do centro -->
+        <g class="s" data-t="9500">
+          <path d="M800 545 C 795 600, 800 640, 805 675" fill="none" stroke="#111" stroke-width="3.5" pathLength="1" marker-end="url(#arrow)" filter="url(#rough)"/>
+          <rect class="mark" x="645" y="700" width="320" height="62" fill="#ffe14d" rx="8" transform="rotate(-2 805 731)"/>
+          <text x="805" y="745" font-size="40" font-weight="700" transform="rotate(-2 805 731)">22/12 às 20h</text>
+          <text x="805" y="805" font-size="30" fill="#d62828" transform="rotate(-2 805 805)">ao vivo · gratuito</text>
+        </g>
+
+        <!-- risco em volta de "contas caindo" -->
+        <g class="s" data-t="10500">
+          <ellipse cx="1300" cy="752" rx="140" ry="58" fill="none" stroke="#d62828" stroke-width="3.5" pathLength="1" filter="url(#rough)" transform="rotate(-4 1300 752)"/>
+        </g>
+      </g>
+    </svg>
+    <div class="bar"><i id="bar"></i></div>
+  </div>
+
+  <p class="note">↑ o mapa completo que você vai ver na aula</p>
+
+  <!-- Troque o href pelo link do cadastro / formulário -->
+  <a class="cta" href="#">GARANTIR MEU LUGAR</a>
+  <p class="small">Aula ao vivo dia 22/12 às 20h · gratuito · vagas limitadas na sala</p>
+
+</main>
+
+<script>
+(function(){
+  var map=document.getElementById('map'), bar=document.getElementById('bar');
+  var steps=[].slice.call(map.querySelectorAll('.s'));
+  var LOOP=14500, timers=[];
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){steps.forEach(function(s){s.classList.add('on')});return}
+  function run(){
+    timers.forEach(clearTimeout);timers=[];
+    map.classList.remove('fade');
+    steps.forEach(function(s){s.classList.remove('on')});
+    void map.getBoundingClientRect();
+    bar.style.transition='none';bar.style.width='0';
+    void bar.offsetWidth;
+    bar.style.transition='width '+LOOP+'ms linear';bar.style.width='100%';
+    steps.forEach(function(s){
+      timers.push(setTimeout(function(){s.classList.add('on')},+s.dataset.t+300));
+    });
+    timers.push(setTimeout(function(){map.classList.add('fade')},LOOP-700));
+    timers.push(setTimeout(run,LOOP));
+  }
+  run();
+})();
+</script>
+</body>
+</html>
