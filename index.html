@@ -32,6 +32,17 @@
   .cta:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 #111}
   .small{margin-top:12px;font-size:14px;color:#666;font-weight:500}
 
+  /* celular: quadro em cima da headline */
+  @media (max-width:700px){
+    .wrap{padding-top:16px}
+    .video{order:1;margin-top:0;box-shadow:5px 5px 0 #111}
+    .note{order:2;margin-top:12px;font-size:18px}
+    .tag{order:3;margin-top:18px}
+    h1{order:4}
+    .cta{order:5}
+    .small{order:6}
+  }
+
   /* animação do mapa */
   .s path,.s rect.box,.s ellipse{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .9s ease-in-out}
   .s text{opacity:0;transition:opacity .5s ease}
